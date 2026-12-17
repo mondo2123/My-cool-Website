@@ -15,6 +15,7 @@ const mondoImages = [
     "Mondos/mondo6.png",
     "Mondos/mondo7.png",
     "Mondos/mondo8.png",
+    "Mondos/mondo9.png",
     
 
 ]
